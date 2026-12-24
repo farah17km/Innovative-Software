@@ -1,11 +1,29 @@
-Student Dorm Shared Expense Splitting System
-A system for managing dorm residents, recording shared bills, and splitting costs among members.
-Folder Structure
-database/schema.sql: Database schema for Users, Items, Invoices, and Invoice_Items.
-src/db_connection.py: SQLite connection and table initialization.
-src/models_logic.py: CRUD operations and expense split calculation.
-src/main.py: Command-line interface for running the system.
-tests/test_models_logic.py: Unit tests for core logic functions.
-Setup and Running
-Run python src/main.py to start the CLI app and initialize the database.
-Run pytest from the project root to execute tests.
+# Student Dorm Shared Expense Splitting System
+
+A Python command-line application for managing dorm residents, recording shared bills, and calculating an equal expense share per member.
+
+## Structure
+```text
+database/schema.sql
+src/__init__.py
+src/db_connection.py
+src/models_logic.py
+src/main.py
+tests/test_models_logic.py
+requirements.txt
+.gitignore
+```
+
+## Requirements
+- Python 3.9 or later
+- Install test dependency: `python -m pip install -r requirements.txt`
+
+## Run
+From the project root:
+`python src/main.py`
+
+## Test
+From the project root:
+`python -m pytest -v`
+
+The tests use a temporary SQLite database and do not change the normal project database.
